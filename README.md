@@ -45,7 +45,7 @@ To register it:
 Also register the post-logout redirect URI:
 
 ```
-YOUR_BUNDLE_ID://logout
+YOUR_BUNDLE_ID:/logout
 ```
 
 ## Step 3 — Configure the URL Scheme in Xcode
