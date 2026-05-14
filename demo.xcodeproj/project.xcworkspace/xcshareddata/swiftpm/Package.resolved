@@ -1,0 +1,24 @@
+{
+  "originHash" : "108c78ab187c4f96275edf6c042bc220ae8691175133cd9cf6aab136358e83ec",
+  "pins" : [
+    {
+      "identity" : "appauth-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/openid/AppAuth-iOS",
+      "state" : {
+        "revision" : "2781038865a80e2c425a1da12cc1327bcd56501f",
+        "version" : "1.7.6"
+      }
+    },
+    {
+      "identity" : "scalekit-sdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/scalekit-inc/scalekit-sdk-ios",
+      "state" : {
+        "revision" : "ec59ce86f41061f16f94cb18fac920e935fb42be",
+        "version" : "0.2.1"
+      }
+    }
+  ],
+  "version" : 3
+}
