@@ -22,7 +22,7 @@ A working iOS demo app showing Scalekit authentication — login, user info disp
 2. In the left sidebar under **DEVELOPERS**, click **Applications**
 3. Click **Create Application**, give it a name (e.g. "iOS App"), and select **Native Application** as the type
 4. Your **Client ID** (starts with `ntvc_`) is shown in the Applications list next to your app — click the copy icon to copy it
-5. Your **Environment URL** is found under **Settings → Environments**
+5. Your **Environment URL** is found under **Settings → API Credentials**
 
 Full reference: [Native App setup guide](https://docs.scalekit.com/authenticate/fsa/multiapp/native-app/)
 
@@ -76,7 +76,7 @@ Open `demo/App/ScalekitDemoApp.swift` and replace the three placeholder values:
 
 ```swift
 @StateObject private var client = ScalekitClient(
-    environmentURL: "YOUR_ENV_URL",   // e.g. "acme.scalekit.cloud" — from Settings → Environments
+    environmentURL: "YOUR_ENV_URL",   // e.g. "acme.scalekit.cloud" — from Settings → API Credentials
     clientId: "YOUR_CLIENT_ID",       // from Applications page — starts with ntvc_
     redirectScheme: "YOUR_BUNDLE_ID"  // e.g. "com.example.myapp"
 )

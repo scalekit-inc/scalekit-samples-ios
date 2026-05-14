@@ -4,7 +4,7 @@ import SwiftUI
 @main
 struct ScalekitDemoApp: App {
     @StateObject private var client = ScalekitClient(
-        // Your Scalekit environment URL — found in the dashboard under Settings → Environments
+        // Your Scalekit environment URL — found in the dashboard under Settings → API Credentials
         // Example: "acme.scalekit.cloud"
         environmentURL: "YOUR_ENV_URL",
 
