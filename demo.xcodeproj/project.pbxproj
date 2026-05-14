@@ -369,7 +369,7 @@
 			repositoryURL = "https://github.com/scalekit-inc/scalekit-sdk-ios";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.2.1;
+				minimumVersion = 0.3.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

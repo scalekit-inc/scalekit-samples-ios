@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/scalekit-inc/scalekit-sdk-ios",
       "state" : {
-        "revision" : "ec59ce86f41061f16f94cb18fac920e935fb42be",
-        "version" : "0.2.1"
+        "revision" : "f4e9bdfabb8a86a7131cafee41cf4aa25ba8d337",
+        "version" : "0.3.0"
       }
     }
   ],
