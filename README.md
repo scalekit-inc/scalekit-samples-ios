@@ -31,15 +31,15 @@ Full reference: [Native App setup guide](https://docs.scalekit.com/authenticate/
 Scalekit needs to know where to redirect after login. The redirect URI for iOS uses your app's bundle identifier as a custom URL scheme:
 
 ```
-YOUR_BUNDLE_ID:/oauth2redirect
+YOUR_BUNDLE_ID:/scalekit/callback
 ```
 
-For example, if your bundle ID is `com.example.myapp`, the redirect URI is `com.example.myapp:/oauth2redirect`.
+For example, if your bundle ID is `com.example.myapp`, the redirect URI is `com.example.myapp:/scalekit/callback`.
 
 To register it:
 
 1. In the Scalekit dashboard, open your Native App under **Applications**
-2. Under **Redirect URIs**, add `YOUR_BUNDLE_ID:/oauth2redirect`
+2. Under **Redirect URIs**, add `YOUR_BUNDLE_ID:/scalekit/callback`
 3. Save
 
 Also register the post-logout redirect URI:
