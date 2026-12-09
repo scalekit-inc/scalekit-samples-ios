@@ -16,6 +16,13 @@ A working iOS demo app showing Scalekit authentication — login, user info disp
 - iOS 15+ simulator or device
 - A Scalekit account — [sign up free](https://app.scalekit.com)
 
+## Clone
+
+```sh
+git clone https://github.com/scalekit-inc/scalekit-samples-ios.git
+cd scalekit-samples-ios
+```
+
 ## Step 1 — Create a Native App in Scalekit
 
 1. Log in to the [Scalekit dashboard](https://app.scalekit.com)
